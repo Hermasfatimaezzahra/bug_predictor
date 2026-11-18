@@ -1,4 +1,7 @@
-scikit-learn
-pandas
-streamlit
-supabase
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy
+joblib
+lizard
+pygments
+pytest
