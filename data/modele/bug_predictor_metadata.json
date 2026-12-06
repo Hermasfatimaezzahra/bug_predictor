@@ -1,0 +1,55 @@
+{
+  "modele": "Ensemble",
+  "calibration": "aucune",
+  "variables": [
+    "loc",
+    "v(g)",
+    "n",
+    "v",
+    "l",
+    "d",
+    "i",
+    "e",
+    "locode",
+    "locomment",
+    "loblank",
+    "loccodeandcomment",
+    "uniq_op",
+    "uniq_opnd",
+    "total_op",
+    "total_opnd",
+    "branchcount"
+  ],
+  "seuils": {
+    "prioritaire": 0.3846261642549892,
+    "equilibre": 0.2926665117707586,
+    "sensible": 0.17083720038436884
+  },
+  "seuil_par_defaut": "equilibre",
+  "taux_de_bugs_entrainement": 0.19988561624249357,
+  "test_projets_connus": {
+    "PR_AUC": 0.4299,
+    "ROC_AUC": 0.7275,
+    "Rappel_top20": 0.4286,
+    "Brier": 0.1404
+  },
+  "test_tri_par_taille": {
+    "PR_AUC": 0.3935,
+    "ROC_AUC": 0.7012,
+    "Rappel_top20": 0.4071
+  },
+  "projet_inconnu_moyenne": {
+    "PR_AUC": 0.4009,
+    "ROC_AUC": 0.7525,
+    "Top20": 0.4522,
+    "PR_AUC_taille": 0.4022,
+    "ROC_AUC_taille": 0.7447,
+    "Top20_taille": 0.4496
+  },
+  "versions": {
+    "python": "3.13.16",
+    "scikit-learn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  }
+}
