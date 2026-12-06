@@ -1,0 +1,12 @@
+# Analyse statique lancée par la CI : erreurs de syntaxe, noms non définis, imports inutilisés
+line-length = 120
+target-version = "py313"
+# Le notebook est un document d'analyse exécuté sur Colab, pas du code de l'application
+extend-exclude = ["notebooks"]
+
+[lint]
+select = ["E9", "F"]
+
+[lint.per-file-ignores]
+# core/bug_predictor.py est écrit par le notebook (%%writefile) : on le garde identique à sa source
+"core/bug_predictor.py" = ["F401"]

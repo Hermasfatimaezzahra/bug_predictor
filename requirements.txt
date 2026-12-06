@@ -1,4 +1,11 @@
-scikit-learn
-pandas
-streamlit
-supabase
+scikit-learn>=1.7.2
+pandas>=2.3.3
+numpy
+joblib
+lizard
+pygments
+streamlit==1.57.0
+pytest
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
